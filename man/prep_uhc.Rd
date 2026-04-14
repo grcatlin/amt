@@ -16,10 +16,10 @@ prep_uhc(object, test_dat, n_samp = 1000, n_dens = 512, verbose = TRUE)
 \method{prep_uhc}{fit_clogit}(object, test_dat, n_samp = 1000, n_dens = 512, verbose = TRUE)
 }
 \arguments{
-\item{object}{\verb{[glm, fit_logit, fit_clogit]} \cr A fitted RSF or (i)SSF model.
+\item{object}{\verb{[glm, fit_logit, fit_clogit]} A fitted RSF or (i)SSF model.
 Should be fit to \emph{training} dataset separate from the testing data.}
 
-\item{test_dat}{\verb{[data.frame]} \cr A \code{data.frame} with \emph{testing} data from
+\item{test_dat}{\verb{[data.frame]} A \code{data.frame} with \emph{testing} data from
 which to sample test points. Should be separate from the data used to train
 the model passed to \code{object}.}
 

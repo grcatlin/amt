@@ -4,24 +4,24 @@
 #' `track` is usually created from a set of `x` and `y` coordinates, possibly
 #' time stamps, and any number of optional columns, such as id, sex, age, etc.
 #'
-#' @param tbl `[data.frame]` \cr The `data.frame` from which a track should be
+#' @param tbl `[data.frame]` The `data.frame` from which a track should be
 #'   created.
-#' @param .x,.y,.t `[expression(1)]` \cr Unquoted variable names of columns
+#' @param .x,.y,.t `[expression(1)]` Unquoted variable names of columns
 #'   containing the x and y coordinates, and optionally a time stamp.
-#' @param ... `[expression]` \cr Additional columns from `tbl` to be used in a
+#' @param ... `[expression]` Additional columns from `tbl` to be used in a
 #'   track. Columns should be provided in the form of `key = val` (e.g., for ids
 #'   this may look like this `id = c(1, 1, 1, 2, 2, 2` for three points for ids
 #'   1 and 2 each).
-#' @param crs `[crs]` \cr An optional coordinate reference system of the
+#' @param crs `[crs]` An optional coordinate reference system of the
 #'   points. Usually just the `epsg` code is sufficient.
-#' @param order_by_ts `[logical(1)]` \cr Should relocations be ordered by time
+#' @param order_by_ts `[logical(1)]` Should relocations be ordered by time
 #'   stamp, default is `TRUE`.
-#' @param check_duplicates `[logical(1)=FALSE]` \cr Should it be checked if there are
+#' @param check_duplicates `[logical(1)=FALSE]` Should it be checked if there are
 #'   duplicated time stamp, default is `FALSE`.
-#' @param all_cols `[logical(1)=FALSE]` \cr Should all columns be carried over to the track object, default is `FALSE`.
-#' @param x,y `[numeric]` \cr The x and y coordinates.
-#' @param t `[POSIXct]` \cr The time stamp.
-#' @param verbose `[logical(1)=FALSE]` \cr Inform when tracks are created.
+#' @param all_cols `[logical(1)=FALSE]` Should all columns be carried over to the track object, default is `FALSE`.
+#' @param x,y `[numeric]` The x and y coordinates.
+#' @param t `[POSIXct]` The time stamp.
+#' @param verbose `[logical(1)=FALSE]` Inform when tracks are created.
 #' @return If `t` was provided an object of class `track_xyt` is returned
 #'   otherwise a `track_xy`.
 #' @export

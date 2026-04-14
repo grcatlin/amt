@@ -3,9 +3,9 @@
 #' Obtain the speed of a track.
 #'
 #' @param x A `track_xyt`.
-#' @param append_na `[logical(1)=TRUE]` \cr Should an `NA` be appended at the end.
+#' @param append_na `[logical(1)=TRUE]` Should an `NA` be appended at the end.
 #' @template dots_none
-#' @return `[numeric]` \cr The speed in `m/s`.
+#' @return `[numeric]` The speed in `m/s`.
 #' @name speed
 #' @export
 

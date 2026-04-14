@@ -11,12 +11,12 @@ hr_cud(x, ...)
 \method{hr_cud}{SpatRaster}(x, ...)
 }
 \arguments{
-\item{x}{\verb{[RasterLayer]} \cr Containing the Utilization Distribution (UD).}
+\item{x}{\verb{[RasterLayer]} Containing the Utilization Distribution (UD).}
 
 \item{...}{Further arguments, none implemented.}
 }
 \value{
-\verb{[RasterLayer]} \cr The cumulative UD.
+\verb{[RasterLayer]} The cumulative UD.
 }
 \description{
 Calculate the cumulative utilization distribution (UD).

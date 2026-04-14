@@ -17,19 +17,19 @@ update_sl_distr(
 update_ta_distr(object, beta_cos_ta = "cos_ta_", ...)
 }
 \arguments{
-\item{object}{\verb{[fit_clogit]} \cr A fitted iSSF model.}
+\item{object}{\verb{[fit_clogit]} A fitted iSSF model.}
 
-\item{beta_sl}{\verb{[character]} \cr The name of the coefficient of the step length.}
+\item{beta_sl}{\verb{[character]} The name of the coefficient of the step length.}
 
-\item{beta_log_sl}{\verb{[character]} \cr The name of the coefficient of the log of the step length.}
+\item{beta_log_sl}{\verb{[character]} The name of the coefficient of the log of the step length.}
 
-\item{beta_sl_sq}{\verb{[character]} \cr The name of the coefficient of the square of the step length.}
+\item{beta_sl_sq}{\verb{[character]} The name of the coefficient of the square of the step length.}
 
-\item{beta_log_sl_sq}{\verb{[character]} \cr The name of the coefficient of the square of log of the step length.}
+\item{beta_log_sl_sq}{\verb{[character]} The name of the coefficient of the square of log of the step length.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{beta_cos_ta}{\verb{[character]} \cr The name of the coefficient of cosine of the turning angle.}
+\item{beta_cos_ta}{\verb{[character]} The name of the coefficient of cosine of the turning angle.}
 }
 \value{
 An \code{amt_distr} object, which consists of a list with the \code{name} of

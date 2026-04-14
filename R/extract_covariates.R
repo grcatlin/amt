@@ -3,10 +3,10 @@
 #' Extract the covariate values at relocations, or at the beginning or end of
 #' steps.
 #' @template track_xy_star_steps
-#' @param covariates `[SpatRaster]` \cr The
+#' @param covariates `[SpatRaster]` The
 #'   (environmental) covariates. For `extract_covariates_var_time` the argument
 #'   `covariates` need to have a `z`-column (i.e. the time stamp).
-#' @param where `[character(1)="end"]{"start", "end", "both"}` \cr For `steps`
+#' @param where `[character(1)="end"]{"start", "end", "both"}` For `steps`
 #'   this determines if the covariate values should be extracted at the
 #'   beginning or the end of a step. or `end`.
 #' @param ... Additional arguments passed to `terra::extract()`.
@@ -100,13 +100,13 @@ extract_covariates_along.steps_xy <- function(x, covariates, ...) {
 
 # Extract covariates varying time -----------------------------------------
 #' @rdname extract_covariates
-#' @param when `[character(1)="any"]{"any", "before", "after"}` \cr Specifies for
+#' @param when `[character(1)="any"]{"any", "before", "after"}` Specifies for
 #'  for `extract_covariates_var_time` whether to look before, after or in both
 #'  direction (`any`) for the temporally closest environmental raster.
-#' @param max_time `[Period(1)]` \cr The maximum time difference between a relocation
+#' @param max_time `[Period(1)]` The maximum time difference between a relocation
 #'  and the corresponding raster. If no rasters are within the specified max.
 #'  distance `NA` is returned.
-#' @param name_covar `[character(1)="time_var_covar"]` \cr The name of the new column.
+#' @param name_covar `[character(1)="time_var_covar"]` The name of the new column.
 #' @export
 
 extract_covariates_var_time <- function(x, ...) {

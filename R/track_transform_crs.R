@@ -13,8 +13,8 @@ transform_coords <- function(x, ...) {
   UseMethod("transform_coords", x)
 }
 
-#' @param crs_from `[crs(1)]` \cr Coordinate reference system the data are currently in, see \code{sf::sf_crs}. If `crs_from` is missing, the `crs`-attribute of the track is used.
-#' @param crs_to `[crs(1)]` \cr Coordinate reference system the data should be transformed to, see \code{sf::st_crs}.
+#' @param crs_from `[crs(1)]` Coordinate reference system the data are currently in, see \code{sf::sf_crs}. If `crs_from` is missing, the `crs`-attribute of the track is used.
+#' @param crs_to `[crs(1)]` Coordinate reference system the data should be transformed to, see \code{sf::st_crs}.
 #' @export
 #' @rdname transform_coords
 #' @examples

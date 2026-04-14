@@ -26,7 +26,7 @@ summarize_sampling_rate_many(x, ...)
 
 \item{...}{Further arguments, none implemented.}
 
-\item{time_unit}{\verb{[character(1) = "auto"]} \cr Which time unit will be used.}
+\item{time_unit}{\verb{[character(1) = "auto"]} Which time unit will be used.}
 
 \item{summarize}{A logical. If \code{TRUE} a summary is returned, otherwise raw
 sampling intervals are returned.}

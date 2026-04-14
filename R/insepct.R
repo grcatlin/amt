@@ -3,8 +3,8 @@
 #' Provides a very basic interface to `leaflet` and lets the user inspect relocations on an interactive map.
 #'
 #' @template track_xy_star
-#' @param cluster `[logical(1)]` \cr If `TRUE` points are clustered at lower zoom levels.
-#' @param popup `[character(nrow(x))]` \cr Optional labels for popups.
+#' @param cluster `[logical(1)]` If `TRUE` points are clustered at lower zoom levels.
+#' @param popup `[character(nrow(x))]` Optional labels for popups.
 #' @template dots_none
 #' @name inspect
 #' @note Important, `x` requires a valid coordinate reference system.

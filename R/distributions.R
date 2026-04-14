@@ -31,10 +31,10 @@ valid_distr_params <- function(dist_name, params) {
 
 #' Display available distributions for step lengths and turn angles.
 #'
-#' @param which_dist `[char(1)="all"]{"all", "ta", "sl"}` \cr Should `all`
+#' @param which_dist `[char(1)="all"]{"all", "ta", "sl"}` Should `all`
 #'   distributions be returned, or only distributions for turn angles (`ta`) or
 #'   step lengths (`sl`).
-#' @param names_only `[logical(1)=FALSE]` \cr Indicates if only the names of
+#' @param names_only `[logical(1)=FALSE]` Indicates if only the names of
 #'   distributions should be returned.
 #' @param ... none implemented.
 #' @export
@@ -65,10 +65,10 @@ available_distr <- function(which_dist = "all", names_only = FALSE, ...) {
 #'
 #' `make_distributions` creates a distribution suitable for using it with integrated step selection functions
 #'
-#' @param name `[char(1)]` \cr Short name of distribution. See `available_distr()`
+#' @param name `[char(1)]` Short name of distribution. See `available_distr()`
 #'   for all currently implemented distributions.
-#' @param params `[list]` \cr A named list with parameters of the distribution.
-#' @param vcov `[matrix]` \cr A matrix with variance and covariances.
+#' @param params `[list]` A named list with parameters of the distribution.
+#' @param vcov `[matrix]` A matrix with variance and covariances.
 #' @param ... none implemented.
 #' @export
 #' @name distributions
@@ -98,7 +98,7 @@ make_distribution <- function(name, params, vcov = NULL, ...) {
 }
 
 #' @export
-#' @param rate `[double(1)>0]` \cr The rate of the exponential distribution.
+#' @param rate `[double(1)>0]` The rate of the exponential distribution.
 #' @rdname distributions
 make_exp_distr <- function(rate = 1) {
   checkmate::check_number(rate, lower = 0)
@@ -106,7 +106,7 @@ make_exp_distr <- function(rate = 1) {
 }
 
 #' @export
-#' @param sd `[double(1)>0]` \cr The standard deviation of the half-normal distribution.
+#' @param sd `[double(1)>0]` The standard deviation of the half-normal distribution.
 #' @rdname distributions
 make_hnorm_distr <- function(sd = 1) {
   checkmate::check_number(sd, lower = 0)
@@ -114,8 +114,8 @@ make_hnorm_distr <- function(sd = 1) {
 }
 
 #' @export
-#' @param meanlog `[double(1)>0]` \cr The standard deviation of the half-normal distribution.
-#' @param sdlog `[double(1)>0]` \cr The standard deviation of the half-normal distribution.
+#' @param meanlog `[double(1)>0]` The standard deviation of the half-normal distribution.
+#' @param sdlog `[double(1)>0]` The standard deviation of the half-normal distribution.
 #' @rdname distributions
 make_lnorm_distr <- function(meanlog = 0, sdlog = 1) {
   checkmate::check_number(meanlog)
@@ -125,8 +125,8 @@ make_lnorm_distr <- function(meanlog = 0, sdlog = 1) {
 
 #' @export
 #' @rdname distributions
-#' @param min `[double(1)]` \cr The minimum of the uniform distribution.
-#' @param max `[double(1)]` \cr The minimum of the uniform distribution.
+#' @param min `[double(1)]` The minimum of the uniform distribution.
+#' @param max `[double(1)]` The minimum of the uniform distribution.
 make_unif_distr <- function(min = -pi, max = pi) {
   checkmate::check_number(min)
   checkmate::check_number(max)
@@ -135,7 +135,7 @@ make_unif_distr <- function(min = -pi, max = pi) {
 
 #' @export
 #' @rdname distributions
-#' @param kappa `[double(1)>=0]` \cr Concentration parameter of the von Mises distribution.
+#' @param kappa `[double(1)>=0]` Concentration parameter of the von Mises distribution.
 make_vonmises_distr <- function(kappa = 1, vcov = NULL) {
   checkmate::check_number(kappa, lower = 0)
   mu <- circular::circular(x = 0)
@@ -145,7 +145,7 @@ make_vonmises_distr <- function(kappa = 1, vcov = NULL) {
 
 #' @export
 #' @rdname distributions
-#' @param shape,scale `[double(1)>=0]` \cr Shape and scale of the Gamma distribution
+#' @param shape,scale `[double(1)>=0]` Shape and scale of the Gamma distribution
 make_gamma_distr <- function(shape = 1, scale = 1, vcov = NULL) {
   checkmate::check_number(shape)
   checkmate::check_number(scale)
@@ -157,8 +157,8 @@ make_gamma_distr <- function(shape = 1, scale = 1, vcov = NULL) {
 #'
 #' Sample random numbers from a distribution created within the `amt` package.
 
-#' @param x `[amt_distr]` \cr A distribution object.
-#' @param n `[integer(1)=100]{>0}` \cr The number of random draws.
+#' @param x `[amt_distr]` A distribution object.
+#' @param n `[integer(1)=100]{>0}` The number of random draws.
 #' @param ... none implemented.
 #' @return A numeric vector.
 #' @export
@@ -197,10 +197,10 @@ random_numbers.amt_distr <- function(x, n = 100, ...) {
 #' are the exponential distribution (`exp`), the gamma distribution (`gamma`)
 #' and the von Mises distribution (`vonmises`).
 #'
-#' @param x `[numeric(>1)]` \cr The observed data.
-#' @param dist_name `[character(1)]{"exp", "gamma", "unif", "vonmises"}` \cr The name of the
+#' @param x `[numeric(>1)]` The observed data.
+#' @param dist_name `[character(1)]{"exp", "gamma", "unif", "vonmises"}` The name of the
 #'   distribution.
-#' @param na.rm `[logical(1)=TRUE]` \cr Indicating whether `NA` should be
+#' @param na.rm `[logical(1)=TRUE]` Indicating whether `NA` should be
 #'   removed before fitting the distribution.
 #'
 #' @return An `amt_distr` object, which consists of a list with the `name` of
@@ -282,12 +282,12 @@ fit_distr <- function(x, dist_name, na.rm = TRUE) {
 #'
 #' Update tentative step length or turning angle distribution from a fitted iSSF.
 #'
-#' @param object `[fit_clogit]` \cr A fitted iSSF model.
-#' @param beta_sl `[character]` \cr The name of the coefficient of the step length.
-#' @param beta_log_sl `[character]` \cr The name of the coefficient of the log of the step length.
-#' @param beta_sl_sq `[character]` \cr The name of the coefficient of the square of the step length.
-#' @param beta_log_sl_sq `[character]` \cr The name of the coefficient of the square of log of the step length.
-#' @param beta_cos_ta `[character]` \cr The name of the coefficient of cosine of the turning angle.
+#' @param object `[fit_clogit]` A fitted iSSF model.
+#' @param beta_sl `[character]` The name of the coefficient of the step length.
+#' @param beta_log_sl `[character]` The name of the coefficient of the log of the step length.
+#' @param beta_sl_sq `[character]` The name of the coefficient of the square of the step length.
+#' @param beta_log_sl_sq `[character]` The name of the coefficient of the square of log of the step length.
+#' @param beta_cos_ta `[character]` The name of the coefficient of cosine of the turning angle.
 #' @template dots_none
 #'
 #' @author Brian J. Smith and Johannes Signer
@@ -518,11 +518,11 @@ update_ta_distr <- function(object, beta_cos_ta = "cos_ta_", ...){
 #'
 #' Functions to update `amt_distr` from iSSF coefficients
 #'
-#' @param beta_sl `[numeric]` \cr The estimate of the coefficient of the step length.
-#' @param beta_log_sl `[numeric]` \cr The estimate of the coefficient of the log of the step length.
-#' @param beta_sl_sq `[character]` \cr The name of the coefficient of the square of the step length.
-#' @param beta_log_sl_sq `[character]` \cr The name of the coefficient of the square of log of the step length.
-#' @param beta_cos_ta `[numeric]` \cr The estimate of the coefficient of cosine of the turning angle.
+#' @param beta_sl `[numeric]` The estimate of the coefficient of the step length.
+#' @param beta_log_sl `[numeric]` The estimate of the coefficient of the log of the step length.
+#' @param beta_sl_sq `[character]` The name of the coefficient of the square of the step length.
+#' @param beta_log_sl_sq `[character]` The name of the coefficient of the square of log of the step length.
+#' @param beta_cos_ta `[numeric]` The estimate of the coefficient of cosine of the turning angle.
 #' @param dist `[amt_distr]` The tentative distribution to be updated
 #' respective distributions.
 #' @name update_distr_man

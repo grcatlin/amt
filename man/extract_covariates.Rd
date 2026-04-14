@@ -46,27 +46,27 @@ extract_covariates_var_time(x, ...)
 )
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt, steps]} \cr Either a track created with \code{mk_track} or \code{track}, or \code{steps}.}
+\item{x}{\code{[track_xy, track_xyt, steps]} Either a track created with \code{mk_track} or \code{track}, or \code{steps}.}
 
 \item{...}{Additional arguments passed to \code{terra::extract()}.}
 
-\item{covariates}{\verb{[SpatRaster]} \cr The
+\item{covariates}{\verb{[SpatRaster]} The
 (environmental) covariates. For \code{extract_covariates_var_time} the argument
 \code{covariates} need to have a \code{z}-column (i.e. the time stamp).}
 
-\item{where}{\verb{[character(1)="end"]\{"start", "end", "both"\}} \cr For \code{steps}
+\item{where}{\verb{[character(1)="end"]\{"start", "end", "both"\}} For \code{steps}
 this determines if the covariate values should be extracted at the
 beginning or the end of a step. or \code{end}.}
 
-\item{when}{\verb{[character(1)="any"]\{"any", "before", "after"\}} \cr Specifies for
+\item{when}{\verb{[character(1)="any"]\{"any", "before", "after"\}} Specifies for
 for \code{extract_covariates_var_time} whether to look before, after or in both
 direction (\code{any}) for the temporally closest environmental raster.}
 
-\item{max_time}{\verb{[Period(1)]} \cr The maximum time difference between a relocation
+\item{max_time}{\verb{[Period(1)]} The maximum time difference between a relocation
 and the corresponding raster. If no rasters are within the specified max.
 distance \code{NA} is returned.}
 
-\item{name_covar}{\verb{[character(1)="time_var_covar"]} \cr The name of the new column.}
+\item{name_covar}{\verb{[character(1)="time_var_covar"]} The name of the new column.}
 }
 \value{
 A \code{tibble} with additional columns for covariate values.

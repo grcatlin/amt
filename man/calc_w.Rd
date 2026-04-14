@@ -7,11 +7,11 @@
 calc_w(f, b, newdata)
 }
 \arguments{
-\item{f}{\verb{[formula]} \cr A model formula.}
+\item{f}{\verb{[formula]} A model formula.}
 
 \item{b}{\verb{[numeric]} A named vector of coefficients.}
 
-\item{newdata}{\verb{[data.frame]} \cr A \code{data.frame} to predict eHSF values.}
+\item{newdata}{\verb{[data.frame]} A \code{data.frame} to predict eHSF values.}
 }
 \description{
 Calculates the value of the exponential habitat selection function

@@ -146,7 +146,7 @@ hr_kde_ref_scaled <- function(
 
 #' @template track_xy_star
 #' @template dots_none
-#' @param rescale `[character(1)]` \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
+#' @param rescale `[character(1)]` Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
 
 #' @param correct Logical scalar that indicates whether or not the estimate should be correct for the two dimensional case.
 #' @return The bandwidth, the standardization method and correction.
@@ -209,7 +209,7 @@ hr_kde_pi.track_xy <- function(x, rescale = "none", correct = TRUE, ...) {
 #' @param trast A template raster.
 #' @param range numeric vector with different candidate h values.
 #' @param which_min A character indicating if the \code{global} or \code{local} minimum should be searched for.
-#' @param rescale `[character(1)]` \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
+#' @param rescale `[character(1)]` Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
 
 #' @details `hr_kde_lscv` calculates least square cross validation bandwidth. This implementation is based on Seaman and Powell (1996).  If \code{whichMin} is \code{"global"} the global minimum is returned, else the local minimum with the largest candidate bandwidth is returned.
 
@@ -297,7 +297,7 @@ lscv <- function(x, hs) {
 #' @template track_xy_star
 #' @template dots_none
 #' @template return_bandwidth
-#' @param rescale `[character(1)]` \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
+#' @param rescale `[character(1)]` Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".
 #' @name bandwidth_ref
 #' @export
 

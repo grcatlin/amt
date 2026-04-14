@@ -5,10 +5,10 @@
 ##
 ## #' Fit a statistical distribution to step lengths.
 ## #'
-## #' @param .tbl `[track_xy,track_xyt]` \cr A track.
-## #' @param x `[expression = sl_]` \cr The name of the column containing step lengths, usually `sl_`.
-## #' @param distr `[character(1)]` \cr Name of the distribution, currently only `gamma`-distribution is supported.
-## #' @param na.rm `[logical(1)]` \cr Should `NA` be removed?
+## #' @param .tbl `[track_xy,track_xyt]` A track.
+## #' @param x `[expression = sl_]` The name of the column containing step lengths, usually `sl_`.
+## #' @param distr `[character(1)]` Name of the distribution, currently only `gamma`-distribution is supported.
+## #' @param na.rm `[logical(1)]` Should `NA` be removed?
 ## #' @template dots_none
 ## #' @name fit_sl_dist
 ## #'
@@ -135,10 +135,10 @@
 ## # turning angles ----------------------------------------------------------
 ## #' Fit a statistical distribution to the turn angles of a track
 ## #'
-## #' @param .tbl `[track_xy,track_xyt]` \cr A track.
-## #' @param x `[expression]` \cr The name of the column containing turn angles, usually `ta_`.
-## #' @param distr `[character(1)]{'vonmises', 'unif'}` \cr Name of the distribution, currently only `vonmises` and `uniform` distribution is supported.
-## #' @param na.rm `[logical(1)]` \cr Should `NA` be removed?
+## #' @param .tbl `[track_xy,track_xyt]` A track.
+## #' @param x `[expression]` The name of the column containing turn angles, usually `ta_`.
+## #' @param distr `[character(1)]{'vonmises', 'unif'}` Name of the distribution, currently only `vonmises` and `uniform` distribution is supported.
+## #' @param na.rm `[logical(1)]` Should `NA` be removed?
 ## #'
 ## #' @template dots_none
 ## #' @name fit_ta_dist
@@ -181,7 +181,7 @@
 ## #' Turn angle parameters
 ## #'
 ## #' Returns the parameter of the distribution (e.g., von Mises) fitted to the distribution of turn angles.
-## #' @param x `[fit_clogit(1),random_steps(1)]` \cr An object that contains either a fitted conditional logistic regression, random steps or just a fitted distribution.
+## #' @param x `[fit_clogit(1),random_steps(1)]` An object that contains either a fitted conditional logistic regression, random steps or just a fitted distribution.
 ## #' @export
 ## #' @template dots_none
 ## #' @name ta_params
@@ -215,7 +215,7 @@
 ## #' Turn angle distribution
 ## #'
 ## #' Returns the name of the distribution (e.g., von Mises) fitted to the distribution of turn angles.
-## #' @param x `[fit_clogit(1),random_steps(1)]` \cr An object that contains either a fitted conditional logistic regression, random steps or just a fitted distribution.
+## #' @param x `[fit_clogit(1),random_steps(1)]` An object that contains either a fitted conditional logistic regression, random steps or just a fitted distribution.
 ## #' @template dots_none
 ## #' @export
 ## #' @name ta_distr
@@ -245,7 +245,7 @@
 ## #'
 ## #' Convenience function to extract kappa and its SE.
 ## #'
-## #' @param x `[list]` \cr Fitted turn angle distribution.
+## #' @param x `[list]` Fitted turn angle distribution.
 ## #' @template dots_none
 ## #' @export
 ## get_kappa <- function (x, ...) {

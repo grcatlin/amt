@@ -46,20 +46,20 @@ random_steps(x, ...)
 
 \item{...}{Further arguments, none implemented.}
 
-\item{n_control}{\verb{[integer(1)=10]\{>1\}} \cr The number of control steps paired
+\item{n_control}{\verb{[integer(1)=10]\{>1\}} The number of control steps paired
 with each observed step.}
 
-\item{angle}{\verb{[numeric(1) = 0]\{-pi < rel_angle < pi\}} \cr Angle for the first step.}
+\item{angle}{\verb{[numeric(1) = 0]\{-pi < rel_angle < pi\}} Angle for the first step.}
 
-\item{rand_sl}{\verb{[numeric]} \cr Numeric vector with random step lengths an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., gamma or exponential).}
+\item{rand_sl}{\verb{[numeric]} Numeric vector with random step lengths an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., gamma or exponential).}
 
-\item{rand_ta}{\verb{[numeric]} \cr Numeric vector with relative turning angles an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., von Mises or uniform).}
+\item{rand_ta}{\verb{[numeric]} Numeric vector with relative turning angles an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., von Mises or uniform).}
 
-\item{sl_distr}{\verb{[amt_distr]} \cr The step-length distribution.}
+\item{sl_distr}{\verb{[amt_distr]} The step-length distribution.}
 
-\item{ta_distr}{\verb{[amt_distr]} \cr The turn-angle distribution.}
+\item{ta_distr}{\verb{[amt_distr]} The turn-angle distribution.}
 
-\item{include_observed}{\verb{[logical(1) = TRUE]} \cr Indicates if observed steps are to be included in the result.}
+\item{include_observed}{\verb{[logical(1) = TRUE]} Indicates if observed steps are to be included in the result.}
 
 \item{start_id}{\link{integer} Index where the numbering for step ids start.}
 }

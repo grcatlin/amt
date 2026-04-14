@@ -7,14 +7,14 @@
 check_factors(model, x1, x2)
 }
 \arguments{
-\item{model}{\verb{[glm, clogit]} \cr The model object from a fitted RSF/(i)SSF.
+\item{model}{\verb{[glm, clogit]} The model object from a fitted RSF/(i)SSF.
 \emph{I.e.}, it will be \code{object$model} when called within \code{log_rss()}.}
 
-\item{x1}{\verb{[data.frame]} \cr A \code{data.frame} representing the habitat values
+\item{x1}{\verb{[data.frame]} A \code{data.frame} representing the habitat values
 at location x_1. Must contain all fitted covariates as expected by
 \code{predict()}.}
 
-\item{x2}{\verb{[data.frame]} \cr A 1-row \code{data.frame} representing the single
+\item{x2}{\verb{[data.frame]} A 1-row \code{data.frame} representing the single
 hypothetical location of x_2. Must contain all fitted covariates as expected
 by \code{predict()}.}
 }

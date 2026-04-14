@@ -16,7 +16,7 @@
 # }
 #
 # #' @export
-# #' @param end `[logical(1)=TRUE]` \cr For steps, should the end or start points be used?
+# #' @param end `[logical(1)=TRUE]` For steps, should the end or start points be used?
 # distance_to_feature.steps_xy <- function(x, y, where = "end", ...) {
 #   checkmate::assert_choice(where, c("end", "start", "both"))
 #

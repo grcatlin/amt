@@ -11,11 +11,11 @@ hr_kde_pi(x, ...)
 \method{hr_kde_pi}{track_xy}(x, rescale = "none", correct = TRUE, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{rescale}{\verb{[character(1)]} \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
+\item{rescale}{\verb{[character(1)]} Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
 
 \item{correct}{Logical scalar that indicates whether or not the estimate should be correct for the two dimensional case.}
 }

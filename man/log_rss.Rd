@@ -13,26 +13,26 @@ log_rss(object, ...)
 \method{log_rss}{fit_clogit}(object, x1, x2, ci = NA, ci_level = 0.95, n_boot = 1000, ...)
 }
 \arguments{
-\item{object}{\verb{[fit_logit, fit_clogit]} \cr A fitted RSF or (i)SSF model.}
+\item{object}{\verb{[fit_logit, fit_clogit]} A fitted RSF or (i)SSF model.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{x1}{\verb{[data.frame]} \cr A \code{data.frame} representing the habitat values
+\item{x1}{\verb{[data.frame]} A \code{data.frame} representing the habitat values
 at location x_1. Must contain all fitted covariates as expected by
 \code{predict()}.}
 
-\item{x2}{\verb{[data.frame]} \cr A 1-row \code{data.frame} representing the single
+\item{x2}{\verb{[data.frame]} A 1-row \code{data.frame} representing the single
 hypothetical location of x_2. Must contain all fitted covariates as expected
 by \code{predict()}.}
 
-\item{ci}{\verb{[character]} \cr Method for estimating confidence intervals around
+\item{ci}{\verb{[character]} Method for estimating confidence intervals around
 log-RSS. \code{NA} skips calculating CIs. Character string \code{"se"} uses standard error
 method and \code{"boot"} uses empirical bootstrap method.}
 
-\item{ci_level}{\verb{[numeric]} \cr Level for confidence interval. Defaults to 0.95
+\item{ci_level}{\verb{[numeric]} Level for confidence interval. Defaults to 0.95
 for a 95\% confidence interval.}
 
-\item{n_boot}{\verb{[integer]} \cr Number of bootstrap samples to estimate confidence
+\item{n_boot}{\verb{[integer]} Number of bootstrap samples to estimate confidence
 intervals. Ignored if \code{ci != "boot"}.}
 }
 \value{

@@ -32,13 +32,13 @@ make_issf_model <- function(
 #' An initial step for simulations. This step can either be created by defining a step from
 #' scratch or by using an observed step.
 #'
-#' @param x `[steps_xyt,numeric(2)]` \cr A step of class `steps_xyt` or the start coordinates..
-#' @param ta_ `[numeric(1)]{0}` \cr The initial turn-angle.
-#' @param time `[POSIXt(1)]{Sys.time()}` \cr The time stamp when the simulation
+#' @param x `[steps_xyt,numeric(2)]` A step of class `steps_xyt` or the start coordinates..
+#' @param ta_ `[numeric(1)]{0}` The initial turn-angle.
+#' @param time `[POSIXt(1)]{Sys.time()}` The time stamp when the simulation
 #'   starts.
-#' @param dt `[Period(1)]{hours(1)}` \cr The sampling rate of the
+#' @param dt `[Period(1)]{hours(1)}` The sampling rate of the
 #'   simulations.
-#' @param crs `[int(1)]{NA}` \cr The coordinate reference system of the start location given as EPSG code.
+#' @param crs `[int(1)]{NA}` The coordinate reference system of the start location given as EPSG code.
 #' @template dots_none
 #' @name make_start
 #'
@@ -110,7 +110,7 @@ get_max_dist <- function(x, ...) {
   UseMethod("get_max_dist")
 }
 
-#' @param x `[fitted_issf]` \cr A fitted integrated step-selection function.
+#' @param x `[fitted_issf]` A fitted integrated step-selection function.
 #' @param p `[numeric(1)]{0.99}` The quantile of the step-length distribution.
 #' @template dots_none
 #' @export
@@ -255,20 +255,20 @@ kernel_setup <- function(template, max.dist = 100, start, covars) {
 #' redistribution kernel is calculated (i.e., the product of the movement kernel
 #' and the selection function).
 #
-#' @param x `[fit_issf]` \cr A fitted integrated step-selection function. Generated either with `fit_issf()` or make `make_issf_model()`.
-#' @param start `[sim_start]` \cr The start position in space and time. See `make_start()`.
-#' @param map `[SpatRaster]` \cr A SpatRaster with all covariates.
-#' @param fun `[function]` \cr A function that is executed on each location of the redistribution kernel. The default function is `extract_covariates()`.
-#' @param max.dist `[numeric(1)]` \cr The maximum distance of the redistribution kernel.
-#' @param n.control `[integer(1)]{1e6}` \cr The number of points of the redistribution kernel (this is only important if `landscape = "continuous"`).
-#' @param n.sample `[integer(1)]{1}` \cr The number of points sampled from the redistribution kernel (this is only important if `as.rast = FALSE`).
-#' @param landscape `[character(1)]{"continuous"}` \cr If `"continuous` the redistribution kernel is sampled using a random sample of size `n.control`. If `landscape = "discrete"` each cell in the redistribution kernel is used.
-#' @param normalize `[logical(1)]{TRUE}` \cr If `TRUE` the redistribution kernel is normalized to sum to one.
-#' @param interpolate `[logical(1)]{FALSE}` \cr If `TRUE` a stochastic redistribution kernel is interpolated to return a raster layer. Note, this is just for completeness and is computationally inefficient in most situations.
-#' @param as.rast `[logical(1)]{TRUE}` \cr If `TRUE` a `SpatRaster` should be returned.
-#' @param tolerance.outside `[numeric(1)]{0}` \cr The proportion of the redistribution kernel that is allowed to be outside the `map`.
-#' @param covars `[tibble]` \cr Additional covariates that might be used in the model (e.g., time of day).
-#' @param compensate.movement `[logical(1)]` \cr Indicates if movement parameters are corrected or not. This only relevant if `landscape = 'discrete'`.
+#' @param x `[fit_issf]` A fitted integrated step-selection function. Generated either with `fit_issf()` or make `make_issf_model()`.
+#' @param start `[sim_start]` The start position in space and time. See `make_start()`.
+#' @param map `[SpatRaster]` A SpatRaster with all covariates.
+#' @param fun `[function]` A function that is executed on each location of the redistribution kernel. The default function is `extract_covariates()`.
+#' @param max.dist `[numeric(1)]` The maximum distance of the redistribution kernel.
+#' @param n.control `[integer(1)]{1e6}` The number of points of the redistribution kernel (this is only important if `landscape = "continuous"`).
+#' @param n.sample `[integer(1)]{1}` The number of points sampled from the redistribution kernel (this is only important if `as.rast = FALSE`).
+#' @param landscape `[character(1)]{"continuous"}` If `"continuous` the redistribution kernel is sampled using a random sample of size `n.control`. If `landscape = "discrete"` each cell in the redistribution kernel is used.
+#' @param normalize `[logical(1)]{TRUE}` If `TRUE` the redistribution kernel is normalized to sum to one.
+#' @param interpolate `[logical(1)]{FALSE}` If `TRUE` a stochastic redistribution kernel is interpolated to return a raster layer. Note, this is just for completeness and is computationally inefficient in most situations.
+#' @param as.rast `[logical(1)]{TRUE}` If `TRUE` a `SpatRaster` should be returned.
+#' @param tolerance.outside `[numeric(1)]{0}` The proportion of the redistribution kernel that is allowed to be outside the `map`.
+#' @param covars `[tibble]` Additional covariates that might be used in the model (e.g., time of day).
+#' @param compensate.movement `[logical(1)]` Indicates if movement parameters are corrected or not. This only relevant if `landscape = 'discrete'`.
 #'
 #' @export
 
@@ -392,7 +392,7 @@ movement_kernel1 <- function(x, sl.model, ta.model) {
 #' Simulate a movement trajectory.
 #'
 #' Function to simulate a movement trajectory (path) from a redistribution kernel.
-#' @param x `[redstirubtion_kernel(1)]` \cr An object of class `redistribution_kernel`.
+#' @param x `[redstirubtion_kernel(1)]` An object of class `redistribution_kernel`.
 #' @template dots_none
 #' @name simulate_path
 #'
@@ -408,8 +408,8 @@ simulate_path.default <- function(x, ...) {
   message("Please pass a redistribution kernel.")
 }
 
-#' @param n.steps `[integer(1)]{100}` \cr The number of simulation steps.
-#' @param start `[sim_start]` \cr The starting point in time and space for the simulations (see `make_start()`).
+#' @param n.steps `[integer(1)]{100}` The number of simulation steps.
+#' @param start `[sim_start]` The starting point in time and space for the simulations (see `make_start()`).
 #' @param verbose `[logical(1)]{FALSE}` If `TRUE` progress of simulations is displayed.
 #' @export
 #' @rdname simulate_path

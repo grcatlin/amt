@@ -10,11 +10,11 @@ centroid(x, ...)
 \method{centroid}{track_xy}(x, spatial = FALSE, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{spatial}{\verb{[logical(1)=FALSE]} \cr Whether or not to return a \code{SpatialPoints}-object.}
+\item{spatial}{\verb{[logical(1)=FALSE]} Whether or not to return a \code{SpatialPoints}-object.}
 }
 \value{
 The centroid of a track as numeric vector if \code{spatial = FALSE}, otherwise as \code{SpatialPoints}.

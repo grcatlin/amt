@@ -3,7 +3,7 @@
 #' Calculate the centroid of a track.
 #'
 #' @template track_xy_star
-#' @param spatial `[logical(1)=FALSE]` \cr Whether or not to return a `SpatialPoints`-object.
+#' @param spatial `[logical(1)=FALSE]` Whether or not to return a `SpatialPoints`-object.
 #' @template dots_none
 #' @name centroid
 #' @return The centroid of a track as numeric vector if `spatial = FALSE`, otherwise as `SpatialPoints`.
@@ -39,7 +39,7 @@ points.track_xy <- function(x, ...) {
 #'
 #' @template track_xy_star
 #' @template dots_none
-#' @return `[tibble]` \cr The coordinates.
+#' @return `[tibble]` The coordinates.
 #' @export
 #' @examples
 #' data(deer)

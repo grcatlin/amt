@@ -11,11 +11,11 @@ hr_kde_ref(x, ...)
 \method{hr_kde_ref}{track_xy}(x, rescale = "none", ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{rescale}{\verb{[character(1)]} \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
+\item{rescale}{\verb{[character(1)]} Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
 }
 \value{
 The estimated bandwidth in x and y direction.

@@ -13,13 +13,13 @@ simulate_path(x, ...)
 \method{simulate_path}{redistribution_kernel}(x, n.steps = 100, start = x$args$start, verbose = FALSE, ...)
 }
 \arguments{
-\item{x}{\verb{[redstirubtion_kernel(1)]} \cr An object of class \code{redistribution_kernel}.}
+\item{x}{\verb{[redstirubtion_kernel(1)]} An object of class \code{redistribution_kernel}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{n.steps}{\verb{[integer(1)]\{100\}} \cr The number of simulation steps.}
+\item{n.steps}{\verb{[integer(1)]\{100\}} The number of simulation steps.}
 
-\item{start}{\verb{[sim_start]} \cr The starting point in time and space for the simulations (see \code{make_start()}).}
+\item{start}{\verb{[sim_start]} The starting point in time and space for the simulations (see \code{make_start()}).}
 
 \item{verbose}{\verb{[logical(1)]\{FALSE\}} If \code{TRUE} progress of simulations is displayed.}
 }

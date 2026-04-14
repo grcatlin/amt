@@ -1,7 +1,7 @@
 #' Get bounding box of a track.
 #' @template track_xy_star
-#' @param spatial `[logical(1)=TRUE]` \cr Whether or not to return an object of class `sf-Polygon`-object or not.
-#' @param buffer `[numeric(0)=NULL]{NULL, >0}` \cr An optional buffer of the bounding box.
+#' @param spatial `[logical(1)=TRUE]` Whether or not to return an object of class `sf-Polygon`-object or not.
+#' @param buffer `[numeric(0)=NULL]{NULL, >0}` An optional buffer of the bounding box.
 #' @template dots_none
 #' @name bbox
 #' @return If `spatial = FALSE` a named vector of length four with the extent of the bounding box. Otherwise a `SpatialPolygon` or a simple feature polygon with the bounding box.

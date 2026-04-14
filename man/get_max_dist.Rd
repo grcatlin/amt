@@ -10,7 +10,7 @@ get_max_dist(x, ...)
 \method{get_max_dist}{fit_clogit}(x, p = 0.99, ...)
 }
 \arguments{
-\item{x}{\verb{[fitted_issf]} \cr A fitted integrated step-selection function.}
+\item{x}{\verb{[fitted_issf]} A fitted integrated step-selection function.}
 
 \item{...}{Further arguments, none implemented.}
 

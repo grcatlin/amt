@@ -1,9 +1,9 @@
 #' Plot step-length distribution
 #'
-#' @param x `[fit_clogit|random_steps]` \cr A fitted step selection or random steps.
-#' @param upper_quantile `[nummeric(1)=0.99]{0-1}` \cr The quantile until where the distribution should be plotted. Typically this will be `0.95` or `0.99`.
-#' @param n `[numeric(1)=1000]{>0}` \cr The number of breaks between `0` and `upper_quantile`.
-#' @param plot `[logical(1)=TRUE]` \cr Indicates if a plot should be drawn or not.
+#' @param x `[fit_clogit|random_steps]` A fitted step selection or random steps.
+#' @param upper_quantile `[nummeric(1)=0.99]{0-1}` The quantile until where the distribution should be plotted. Typically this will be `0.95` or `0.99`.
+#' @param n `[numeric(1)=1000]{>0}` The number of breaks between `0` and `upper_quantile`.
+#' @param plot `[logical(1)=TRUE]` Indicates if a plot should be drawn or not.
 #' @template dots_none
 #' @return A plot of the step-length distribution.
 #' @export

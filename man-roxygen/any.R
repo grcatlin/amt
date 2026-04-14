@@ -1,1 +1,1 @@
-#' @param x \code{[any]} \cr Object to check.
+#' @param x \code{[any]} Object to check.

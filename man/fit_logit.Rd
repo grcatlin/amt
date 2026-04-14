@@ -10,9 +10,9 @@ fit_logit(data, formula, ...)
 fit_rsf(data, formula, ...)
 }
 \arguments{
-\item{data}{\verb{[data.frame]} \cr The data used to fit a model.}
+\item{data}{\verb{[data.frame]} The data used to fit a model.}
 
-\item{formula}{\verb{[formula]} \cr The model formula.}
+\item{formula}{\verb{[formula]} The model formula.}
 
 \item{...}{Further arguments passed to \code{stats::glm}.}
 }

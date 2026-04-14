@@ -3,9 +3,9 @@
 #' Methods to calculate the overlap of two or more home-range estimates.
 #'
 #' @param x,y A home-range estimate
-#' @param type `[character](1)` \cr Type of index, should be one of `hr`, `phr`,
+#' @param type `[character](1)` Type of index, should be one of `hr`, `phr`,
 #'   `vi`, `ba`, `udoi`, or `hd`.
-#' @param conditional `[logical](1)` \cr Whether or not conditional UDs are
+#' @param conditional `[logical](1)` Whether or not conditional UDs are
 #'   used. If `TRUE` levels from that were used to estimate home ranges will be
 #'   used.
 #' @template dots_none
@@ -119,8 +119,8 @@ vol_base <- function(ud_i, ud_j, type) {
 
 #' @rdname hr_overlaps
 #' @export
-#' @param  which `[character = "consecutive"]` \cr Should only consecutive overlaps be calculated or all combinations? Possible values all `all`, `consecutive` and `one_to_all`.
-#' @param  labels `[character=NULL]` \cr Labels for different instances. If `NULL` (the default) numbers will be used.
+#' @param  which `[character = "consecutive"]` Should only consecutive overlaps be calculated or all combinations? Possible values all `all`, `consecutive` and `one_to_all`.
+#' @param  labels `[character=NULL]` Labels for different instances. If `NULL` (the default) numbers will be used.
 hr_overlap.list <- function(
   x, type = "hr", conditional = FALSE,  which = "consecutive", labels = NULL, ...) {
 

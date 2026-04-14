@@ -3,7 +3,7 @@
 #' Several other packages provides methods to analyze movement data, and `amt` provides coercion methods to some packages.
 #'
 #' @template track_xy_star
-#' @param id `[numeric,character,factor]` \cr Animal id(s).
+#' @param id `[numeric,character,factor]` Animal id(s).
 #' @template dots_none
 #' @name coercion
 #' @return An object of the class to which coercion is performed to.
@@ -18,7 +18,7 @@ as_sf.track_xy <- function(x, ...) {
 }
 
 #' @export
-#' @param end `[logical(1)=TRUE]` \cr For steps, should the end or start points be used?
+#' @param end `[logical(1)=TRUE]` For steps, should the end or start points be used?
 #' @rdname coercion
 as_sf.steps_xy <- function(x, end = TRUE, ...) {
   as_sf_points(x, end = end, ...)
@@ -55,7 +55,7 @@ as_sf_points.track_xy <- function(x, ...) {
 
 #' @rdname as_sf_points
 #' @export
-#' @param end `[logical(1)=TRUE]` \cr For steps, should the end or start points be used?
+#' @param end `[logical(1)=TRUE]` For steps, should the end or start points be used?
 as_sf_points.steps_xy <- function(x, end = TRUE, ...) {
 
   p <- if (end) {

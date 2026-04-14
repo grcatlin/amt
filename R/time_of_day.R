@@ -2,8 +2,8 @@
 #'
 #' A convenience wrapper around `suncalc::getSunlightTimes` to annotate if a fix was taken during day or night (optionally also include dawn and dusk).
 #'
-#' @param x `[track_xyt,steps_xyt]`\cr A track or steps.
-#' @param include.crepuscule `[logical(1)=TRUE]`\cr Should dawn and dusk be included.
+#' @param x `[track_xyt,steps_xyt]` A track or steps.
+#' @param include.crepuscule `[logical(1)=TRUE]` Should dawn and dusk be included.
 #' @param where `[character(1)="end"]{"start", "end", "both"}` For `steps`, should the start, end or both time points be used?
 #' @template dots_none
 #' @return A `tibble` with an additional column `tod_` that contains the time of the day for each relocation.

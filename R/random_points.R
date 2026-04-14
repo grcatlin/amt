@@ -2,11 +2,11 @@
 #'
 #' Functions to generate random points within an animals home range. This is usually the first step for investigating habitat selection via Resource Selection Functions (RSF).
 #' @template track_xy_star
-#' @param n `[integer(1)]` \cr The number of random points.
-#' @param type `[character(1)]` \cr Argument passed to `sf::st_sample`. The default is `random`.
-#' @param level `[numeric(1)]` \cr Home-range level of the minimum convex polygon, used for generating the background samples.
-#' @param hr `[character(1)]` \cr The home range estimator to be used. Currently only "mcp" and "kde" are implemented.
-#' @param presence `[track]` \cr The presence points, that will be added to the result.
+#' @param n `[integer(1)]` The number of random points.
+#' @param type `[character(1)]` Argument passed to `sf::st_sample`. The default is `random`.
+#' @param level `[numeric(1)]` Home-range level of the minimum convex polygon, used for generating the background samples.
+#' @param hr `[character(1)]` The home range estimator to be used. Currently only "mcp" and "kde" are implemented.
+#' @param presence `[track]` The presence points, that will be added to the result.
 #' @param ... `[any]`\cr None implemented.
 #' @note For objects of class `track_xyt` the timestamp (`t_`) is lost.
 #' @return A `tibble` with the observed and random points and a new column `case_` that indicates if a point is observed (`case_ = TRUE`) or random (`case_ TRUE`).

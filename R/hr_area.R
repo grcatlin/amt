@@ -2,7 +2,7 @@
 #'
 #' Obtain the area of a home-range estimate, possible at different isopleth levels.
 #' @param x An object of class `hr`
-#' @param units `[logic(1)]` \cr Should areas be returned as units? If `FALSE` areas are returned as numeric values.
+#' @param units `[logic(1)]` Should areas be returned as units? If `FALSE` areas are returned as numeric values.
 #' @param level The level at which the area will be calculated.
 #' @template dots_none
 #' @return A `tibble` with the home-range level and the area.

@@ -29,10 +29,10 @@ hr_isopleths(x, ...)
 
 \item{...}{Further arguments, none implemented.}
 
-\item{levels}{\verb{[numeric]} \cr The isopleth levels used for calculating home
+\item{levels}{\verb{[numeric]} The isopleth levels used for calculating home
 ranges. Should be \verb{0 < level < 1}.}
 
-\item{descending}{\verb{[logical = TRUE]} \cr Indicating if levels (and thus the polygons) should be ordered in descending (default) or not.}
+\item{descending}{\verb{[logical = TRUE]} Indicating if levels (and thus the polygons) should be ordered in descending (default) or not.}
 
 \item{conf.level}{The confidence level for isopleths for \code{aKDE}.}
 }

@@ -7,7 +7,7 @@
 as_sf_lines(x, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 }

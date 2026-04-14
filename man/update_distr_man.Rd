@@ -23,15 +23,15 @@ update_vonmises(dist, beta_cos_ta)
 \item{dist}{\verb{[amt_distr]} The tentative distribution to be updated
 respective distributions.}
 
-\item{beta_sl}{\verb{[numeric]} \cr The estimate of the coefficient of the step length.}
+\item{beta_sl}{\verb{[numeric]} The estimate of the coefficient of the step length.}
 
-\item{beta_log_sl}{\verb{[numeric]} \cr The estimate of the coefficient of the log of the step length.}
+\item{beta_log_sl}{\verb{[numeric]} The estimate of the coefficient of the log of the step length.}
 
-\item{beta_sl_sq}{\verb{[character]} \cr The name of the coefficient of the square of the step length.}
+\item{beta_sl_sq}{\verb{[character]} The name of the coefficient of the square of the step length.}
 
-\item{beta_log_sl_sq}{\verb{[character]} \cr The name of the coefficient of the square of log of the step length.}
+\item{beta_log_sl_sq}{\verb{[character]} The name of the coefficient of the square of log of the step length.}
 
-\item{beta_cos_ta}{\verb{[numeric]} \cr The estimate of the coefficient of cosine of the turning angle.}
+\item{beta_cos_ta}{\verb{[numeric]} The estimate of the coefficient of cosine of the turning angle.}
 }
 \value{
 A distribution

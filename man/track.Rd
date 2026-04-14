@@ -35,33 +35,33 @@ make_track(
 track(x, y, t, ..., crs = NULL)
 }
 \arguments{
-\item{tbl}{\verb{[data.frame]} \cr The \code{data.frame} from which a track should be
+\item{tbl}{\verb{[data.frame]} The \code{data.frame} from which a track should be
 created.}
 
-\item{.x, .y, .t}{\verb{[expression(1)]} \cr Unquoted variable names of columns
+\item{.x, .y, .t}{\verb{[expression(1)]} Unquoted variable names of columns
 containing the x and y coordinates, and optionally a time stamp.}
 
-\item{...}{\verb{[expression]} \cr Additional columns from \code{tbl} to be used in a
+\item{...}{\verb{[expression]} Additional columns from \code{tbl} to be used in a
 track. Columns should be provided in the form of \code{key = val} (e.g., for ids
 this may look like this \verb{id = c(1, 1, 1, 2, 2, 2} for three points for ids
 1 and 2 each).}
 
-\item{crs}{\verb{[crs]} \cr An optional coordinate reference system of the
+\item{crs}{\verb{[crs]} An optional coordinate reference system of the
 points. Usually just the \code{epsg} code is sufficient.}
 
-\item{order_by_ts}{\verb{[logical(1)]} \cr Should relocations be ordered by time
+\item{order_by_ts}{\verb{[logical(1)]} Should relocations be ordered by time
 stamp, default is \code{TRUE}.}
 
-\item{check_duplicates}{\verb{[logical(1)=FALSE]} \cr Should it be checked if there are
+\item{check_duplicates}{\verb{[logical(1)=FALSE]} Should it be checked if there are
 duplicated time stamp, default is \code{FALSE}.}
 
-\item{all_cols}{\verb{[logical(1)=FALSE]} \cr Should all columns be carried over to the track object, default is \code{FALSE}.}
+\item{all_cols}{\verb{[logical(1)=FALSE]} Should all columns be carried over to the track object, default is \code{FALSE}.}
 
-\item{verbose}{\verb{[logical(1)=FALSE]} \cr Inform when tracks are created.}
+\item{verbose}{\verb{[logical(1)=FALSE]} Inform when tracks are created.}
 
-\item{x, y}{\verb{[numeric]} \cr The x and y coordinates.}
+\item{x, y}{\verb{[numeric]} The x and y coordinates.}
 
-\item{t}{\verb{[POSIXct]} \cr The time stamp.}
+\item{t}{\verb{[POSIXct]} The time stamp.}
 }
 \value{
 If \code{t} was provided an object of class \code{track_xyt} is returned

@@ -4,18 +4,18 @@
 #' polygon, kernel density, and local convex hull home range respectively.
 #'
 #' @template track_xy_star
-#' @param levels `[numeric]` \cr The isopleth levels used for calculating home
+#' @param levels `[numeric]` The isopleth levels used for calculating home
 #'   ranges. Should be `0 < level < 1`.
-#' @param n `[integer(1)]` \cr The number of neighbors used when calculating
+#' @param n `[integer(1)]` The number of neighbors used when calculating
 #'   local convex hulls.
-#' @param rand_buffer `[numeric(1)]` \cr Random buffer to avoid polygons with
+#' @param rand_buffer `[numeric(1)]` Random buffer to avoid polygons with
 #'   area 0 (if coordinates are numerically identical).
-#' @param trast `[SpatRast]` \cr A template raster for kernel density home-ranges.
-#' @param keep.data `[logic(1)]` \cr Should the original tracking data be included in the estimate?
+#' @param trast `[SpatRast]` A template raster for kernel density home-ranges.
+#' @param keep.data `[logic(1)]` Should the original tracking data be included in the estimate?
 #' @param model A continuous time movement model. This can be fitted either with `ctmm::ctmm.fit` or `fit_ctmm`.
-#' @param wrap `[logical(1)]` \cr If `TRUE` the UD is wrapped (see `terra::wrap()`).
+#' @param wrap `[logical(1)]` If `TRUE` the UD is wrapped (see `terra::wrap()`).
 #' @template dots_none
-#' @param h `[numeric(2)]` \cr The bandwidth for kernel density estimation.
+#' @param h `[numeric(2)]` The bandwidth for kernel density estimation.
 #' @return A `hr`-estimate.
 #' @references Worton, B. J. (1989). Kernel methods for estimating the utilization distribution in home-range studies. _Ecology, 70(1)_, 164-168.
 #' C. H. Fleming, W. F. Fagan, T. Mueller, K. A. Olson, P. Leimgruber, J. M. Calabrese, “Rigorous home-range estimation with movement data: A new autocorrelated kernel-density estimator”, Ecology, 96:5, 1182-1188 (2015).

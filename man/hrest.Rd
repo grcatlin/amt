@@ -54,29 +54,29 @@ hr_mcp(x, ...)
 hr_od(x, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
 \item{model}{A continuous time movement model. This can be fitted either with \code{ctmm::ctmm.fit} or \code{fit_ctmm}.}
 
-\item{keep.data}{\verb{[logic(1)]} \cr Should the original tracking data be included in the estimate?}
+\item{keep.data}{\verb{[logic(1)]} Should the original tracking data be included in the estimate?}
 
-\item{trast}{\verb{[SpatRast]} \cr A template raster for kernel density home-ranges.}
+\item{trast}{\verb{[SpatRast]} A template raster for kernel density home-ranges.}
 
-\item{levels}{\verb{[numeric]} \cr The isopleth levels used for calculating home
+\item{levels}{\verb{[numeric]} The isopleth levels used for calculating home
 ranges. Should be \verb{0 < level < 1}.}
 
-\item{wrap}{\verb{[logical(1)]} \cr If \code{TRUE} the UD is wrapped (see \code{terra::wrap()}).}
+\item{wrap}{\verb{[logical(1)]} If \code{TRUE} the UD is wrapped (see \code{terra::wrap()}).}
 
-\item{h}{\verb{[numeric(2)]} \cr The bandwidth for kernel density estimation.}
+\item{h}{\verb{[numeric(2)]} The bandwidth for kernel density estimation.}
 
-\item{n}{\verb{[integer(1)]} \cr The number of neighbors used when calculating
+\item{n}{\verb{[integer(1)]} The number of neighbors used when calculating
 local convex hulls.}
 
 \item{type}{\code{k}, \code{r} or \code{a}. Type of LoCoH.}
 
-\item{rand_buffer}{\verb{[numeric(1)]} \cr Random buffer to avoid polygons with
+\item{rand_buffer}{\verb{[numeric(1)]} Random buffer to avoid polygons with
 area 0 (if coordinates are numerically identical).}
 }
 \value{

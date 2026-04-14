@@ -16,19 +16,19 @@ random_points(x, ...)
 \method{random_points}{track_xy}(x, level = 1, hr = "mcp", n = nrow(x) * 10, type = "random", ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{\verb{[any]}\cr None implemented.}
 
-\item{n}{\verb{[integer(1)]} \cr The number of random points.}
+\item{n}{\verb{[integer(1)]} The number of random points.}
 
-\item{type}{\verb{[character(1)]} \cr Argument passed to \code{sf::st_sample}. The default is \code{random}.}
+\item{type}{\verb{[character(1)]} Argument passed to \code{sf::st_sample}. The default is \code{random}.}
 
-\item{presence}{\verb{[track]} \cr The presence points, that will be added to the result.}
+\item{presence}{\verb{[track]} The presence points, that will be added to the result.}
 
-\item{level}{\verb{[numeric(1)]} \cr Home-range level of the minimum convex polygon, used for generating the background samples.}
+\item{level}{\verb{[numeric(1)]} Home-range level of the minimum convex polygon, used for generating the background samples.}
 
-\item{hr}{\verb{[character(1)]} \cr The home range estimator to be used. Currently only "mcp" and "kde" are implemented.}
+\item{hr}{\verb{[character(1)]} The home range estimator to be used. Currently only "mcp" and "kde" are implemented.}
 }
 \value{
 A \code{tibble} with the observed and random points and a new column \code{case_} that indicates if a point is observed (\code{case_ = TRUE}) or random (\verb{case_ TRUE}).

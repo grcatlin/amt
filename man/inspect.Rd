@@ -10,13 +10,13 @@ inspect(x, ...)
 \method{inspect}{track_xy}(x, popup = NULL, cluster = TRUE, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{popup}{\verb{[character(nrow(x))]} \cr Optional labels for popups.}
+\item{popup}{\verb{[character(nrow(x))]} Optional labels for popups.}
 
-\item{cluster}{\verb{[logical(1)]} \cr If \code{TRUE} points are clustered at lower zoom levels.}
+\item{cluster}{\verb{[logical(1)]} If \code{TRUE} points are clustered at lower zoom levels.}
 }
 \value{
 An interactive \code{leaflet} map.

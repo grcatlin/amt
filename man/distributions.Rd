@@ -26,30 +26,30 @@ make_vonmises_distr(kappa = 1, vcov = NULL)
 make_gamma_distr(shape = 1, scale = 1, vcov = NULL)
 }
 \arguments{
-\item{name}{\verb{[char(1)]} \cr Short name of distribution. See \code{available_distr()}
+\item{name}{\verb{[char(1)]} Short name of distribution. See \code{available_distr()}
 for all currently implemented distributions.}
 
-\item{params}{\verb{[list]} \cr A named list with parameters of the distribution.}
+\item{params}{\verb{[list]} A named list with parameters of the distribution.}
 
-\item{vcov}{\verb{[matrix]} \cr A matrix with variance and covariances.}
+\item{vcov}{\verb{[matrix]} A matrix with variance and covariances.}
 
 \item{...}{none implemented.}
 
-\item{rate}{\verb{[double(1)>0]} \cr The rate of the exponential distribution.}
+\item{rate}{\verb{[double(1)>0]} The rate of the exponential distribution.}
 
-\item{sd}{\verb{[double(1)>0]} \cr The standard deviation of the half-normal distribution.}
+\item{sd}{\verb{[double(1)>0]} The standard deviation of the half-normal distribution.}
 
-\item{meanlog}{\verb{[double(1)>0]} \cr The standard deviation of the half-normal distribution.}
+\item{meanlog}{\verb{[double(1)>0]} The standard deviation of the half-normal distribution.}
 
-\item{sdlog}{\verb{[double(1)>0]} \cr The standard deviation of the half-normal distribution.}
+\item{sdlog}{\verb{[double(1)>0]} The standard deviation of the half-normal distribution.}
 
-\item{min}{\verb{[double(1)]} \cr The minimum of the uniform distribution.}
+\item{min}{\verb{[double(1)]} The minimum of the uniform distribution.}
 
-\item{max}{\verb{[double(1)]} \cr The minimum of the uniform distribution.}
+\item{max}{\verb{[double(1)]} The minimum of the uniform distribution.}
 
-\item{kappa}{\verb{[double(1)>=0]} \cr Concentration parameter of the von Mises distribution.}
+\item{kappa}{\verb{[double(1)>=0]} Concentration parameter of the von Mises distribution.}
 
-\item{shape, scale}{\verb{[double(1)>=0]} \cr Shape and scale of the Gamma distribution}
+\item{shape, scale}{\verb{[double(1)>=0]} Shape and scale of the Gamma distribution}
 }
 \value{
 A list of class \code{amt_distr} that contains the name (\code{name}) and parameters (\code{params}) of a distribution.

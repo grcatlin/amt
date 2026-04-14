@@ -2,10 +2,10 @@
 #'
 #' Obtain the isopleths of a home-range estimate, possible at different isopleth levels.
 #' @param x An object of class `hr`
-#' @param levels `[numeric]` \cr The isopleth levels used for calculating home
+#' @param levels `[numeric]` The isopleth levels used for calculating home
 #'   ranges. Should be `0 < level < 1`.
 #' @param conf.level The confidence level for isopleths for `aKDE`.
-#' @param descending `[logical = TRUE]` \cr Indicating if levels (and thus the polygons) should be ordered in descending (default) or not.
+#' @param descending `[logical = TRUE]` Indicating if levels (and thus the polygons) should be ordered in descending (default) or not.
 #' @return A `tibble` with the home-range level and a simple feature columns with the isoploth as multipolygon.
 #' @template dots_none
 #' @name hr_isopleths

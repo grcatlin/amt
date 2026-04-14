@@ -23,19 +23,19 @@ make_start(x, ...)
 \method{make_start}{steps_xyt}(x, ...)
 }
 \arguments{
-\item{x}{\verb{[steps_xyt,numeric(2)]} \cr A step of class \code{steps_xyt} or the start coordinates..}
+\item{x}{\verb{[steps_xyt,numeric(2)]} A step of class \code{steps_xyt} or the start coordinates..}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{ta_}{\verb{[numeric(1)]\{0\}} \cr The initial turn-angle.}
+\item{ta_}{\verb{[numeric(1)]\{0\}} The initial turn-angle.}
 
-\item{time}{\verb{[POSIXt(1)]\{Sys.time()\}} \cr The time stamp when the simulation
+\item{time}{\verb{[POSIXt(1)]\{Sys.time()\}} The time stamp when the simulation
 starts.}
 
-\item{dt}{\verb{[Period(1)]\{hours(1)\}} \cr The sampling rate of the
+\item{dt}{\verb{[Period(1)]\{hours(1)\}} The sampling rate of the
 simulations.}
 
-\item{crs}{\verb{[int(1)]\{NA\}} \cr The coordinate reference system of the start location given as EPSG code.}
+\item{crs}{\verb{[int(1)]\{NA\}} The coordinate reference system of the start location given as EPSG code.}
 }
 \description{
 An initial step for simulations. This step can either be created by defining a step from

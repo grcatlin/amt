@@ -2,19 +2,19 @@
 #'
 #' Calculate log-RSS(x1, x2) for a fitted RSF or (i)SSF
 #'
-#' @param object `[fit_logit, fit_clogit]` \cr A fitted RSF or (i)SSF model.
-#' @param x1 `[data.frame]` \cr A `data.frame` representing the habitat values
+#' @param object `[fit_logit, fit_clogit]` A fitted RSF or (i)SSF model.
+#' @param x1 `[data.frame]` A `data.frame` representing the habitat values
 #' at location x_1. Must contain all fitted covariates as expected by
 #' `predict()`.
-#' @param x2 `[data.frame]` \cr A 1-row `data.frame` representing the single
+#' @param x2 `[data.frame]` A 1-row `data.frame` representing the single
 #' hypothetical location of x_2. Must contain all fitted covariates as expected
 #' by `predict()`.
-#' @param ci `[character]` \cr Method for estimating confidence intervals around
+#' @param ci `[character]` Method for estimating confidence intervals around
 #' log-RSS. `NA` skips calculating CIs. Character string `"se"` uses standard error
 #' method and `"boot"` uses empirical bootstrap method.
-#' @param ci_level `[numeric]` \cr Level for confidence interval. Defaults to 0.95
+#' @param ci_level `[numeric]` Level for confidence interval. Defaults to 0.95
 #' for a 95% confidence interval.
-#' @param n_boot `[integer]` \cr Number of bootstrap samples to estimate confidence
+#' @param n_boot `[integer]` Number of bootstrap samples to estimate confidence
 #' intervals. Ignored if `ci != "boot"`.
 #' @template dots_none
 #'
@@ -542,12 +542,12 @@ append_x1 <- function(string){
 #'
 #' Check factor levels before log-RSS calculation
 #'
-#' @param model `[glm, clogit]` \cr The model object from a fitted RSF/(i)SSF.
+#' @param model `[glm, clogit]` The model object from a fitted RSF/(i)SSF.
 #' *I.e.*, it will be `object$model` when called within `log_rss()`.
-#' @param x1 `[data.frame]` \cr A `data.frame` representing the habitat values
+#' @param x1 `[data.frame]` A `data.frame` representing the habitat values
 #' at location x_1. Must contain all fitted covariates as expected by
 #' `predict()`.
-#' @param x2 `[data.frame]` \cr A 1-row `data.frame` representing the single
+#' @param x2 `[data.frame]` A 1-row `data.frame` representing the single
 #' hypothetical location of x_2. Must contain all fitted covariates as expected
 #' by `predict()`.
 #'

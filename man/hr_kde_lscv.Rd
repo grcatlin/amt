@@ -13,13 +13,13 @@ hr_kde_lscv(
 )
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{range}{numeric vector with different candidate h values.}
 
 \item{which_min}{A character indicating if the \code{global} or \code{local} minimum should be searched for.}
 
-\item{rescale}{\verb{[character(1)]} \cr Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
+\item{rescale}{\verb{[character(1)]} Rescaling method for reference bandwidth calculation. Must be one of "unitvar", "xvar", or "none".}
 
 \item{trast}{A template raster.}
 }

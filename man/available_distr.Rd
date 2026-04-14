@@ -7,11 +7,11 @@
 available_distr(which_dist = "all", names_only = FALSE, ...)
 }
 \arguments{
-\item{which_dist}{\verb{[char(1)="all"]\{"all", "ta", "sl"\}} \cr Should \code{all}
+\item{which_dist}{\verb{[char(1)="all"]\{"all", "ta", "sl"\}} Should \code{all}
 distributions be returned, or only distributions for turn angles (\code{ta}) or
 step lengths (\code{sl}).}
 
-\item{names_only}{\verb{[logical(1)=FALSE]} \cr Indicates if only the names of
+\item{names_only}{\verb{[logical(1)=FALSE]} Indicates if only the names of
 distributions should be returned.}
 
 \item{...}{none implemented.}

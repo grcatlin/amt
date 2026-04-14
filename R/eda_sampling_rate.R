@@ -96,7 +96,7 @@ summarize_sampling_rate_many <- function(x, ...) {
 }
 
 #' @rdname summarize_sampling_rate
-#' @param time_unit `[character(1) = "auto"]` \cr Which time unit will be used.
+#' @param time_unit `[character(1) = "auto"]` Which time unit will be used.
 #' @param cols Columns used for grouping.
 #' @export
 #' @examples

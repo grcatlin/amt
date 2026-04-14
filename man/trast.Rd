@@ -11,7 +11,7 @@ make_trast(x, ...)
 \method{make_trast}{track_xy}(x, factor = 1.5, res = max(c(extent_max(x)/100, 1e-09)), ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 

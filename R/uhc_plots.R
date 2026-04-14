@@ -2,9 +2,9 @@
 #'
 #' Creates data used to make used-habitat calibration plots
 #'
-#' @param object `[glm, fit_logit, fit_clogit]` \cr A fitted RSF or (i)SSF model.
+#' @param object `[glm, fit_logit, fit_clogit]` A fitted RSF or (i)SSF model.
 #' Should be fit to *training* dataset separate from the testing data.
-#' @param test_dat `[data.frame]` \cr A `data.frame` with *testing* data from
+#' @param test_dat `[data.frame]` A `data.frame` with *testing* data from
 #' which to sample test points. Should be separate from the data used to train
 #' the model passed to `object`.
 #' @param n_samp `[numeric = 1000]` A `vector` of length 1 giving the number of
@@ -395,9 +395,9 @@ prep_uhc.fit_clogit <- function(object, test_dat,
 #'
 #' Internal function to check and format `test_dat`
 #'
-#' @param object `[glm, fit_logit, fit_clogit]` \cr A fitted RSF or (i)SSF model.
+#' @param object `[glm, fit_logit, fit_clogit]` A fitted RSF or (i)SSF model.
 #' Should be fit to *training* dataset separate from the testing data.
-#' @param test_dat `[data.frame]` \cr A `data.frame` with *testing* data from
+#' @param test_dat `[data.frame]` A `data.frame` with *testing* data from
 #' which to sample test points. Should be separate from the data used to train
 #' the model passed to `object`.
 #' @param verbose `[logical]` Should messages be displayed (`TRUE`) or not
@@ -720,9 +720,9 @@ ua_distr <- function(name, type, data, lims, resp,
 #'
 #' Calculates the value of the exponential habitat selection function
 #'
-#' @param f `[formula]` \cr A model formula.
+#' @param f `[formula]` A model formula.
 #' @param b `[numeric]` A named vector of coefficients.
-#' @param newdata `[data.frame]` \cr A `data.frame` to predict eHSF values.
+#' @param newdata `[data.frame]` A `data.frame` to predict eHSF values.
 #'
 #' @details This is actually like to be w(x) * phi(x) for an iSSF.
 #'

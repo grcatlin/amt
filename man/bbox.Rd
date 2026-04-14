@@ -13,13 +13,13 @@ bbox(x, ...)
 \method{bbox}{steps_xy}(x, spatial = TRUE, buffer = NULL, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt]} \cr A track created with \code{make_track}.}
+\item{x}{\code{[track_xy, track_xyt]} A track created with \code{make_track}.}
 
 \item{...}{Further arguments, none implemented.}
 
-\item{spatial}{\verb{[logical(1)=TRUE]} \cr Whether or not to return an object of class \code{sf-Polygon}-object or not.}
+\item{spatial}{\verb{[logical(1)=TRUE]} Whether or not to return an object of class \code{sf-Polygon}-object or not.}
 
-\item{buffer}{\verb{[numeric(0)=NULL]\{NULL, >0\}} \cr An optional buffer of the bounding box.}
+\item{buffer}{\verb{[numeric(0)=NULL]\{NULL, >0\}} An optional buffer of the bounding box.}
 }
 \value{
 If \code{spatial = FALSE} a named vector of length four with the extent of the bounding box. Otherwise a \code{SpatialPolygon} or a simple feature polygon with the bounding box.

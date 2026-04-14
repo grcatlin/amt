@@ -7,10 +7,10 @@
 prep_test_dat(object, test_dat, verbose = TRUE)
 }
 \arguments{
-\item{object}{\verb{[glm, fit_logit, fit_clogit]} \cr A fitted RSF or (i)SSF model.
+\item{object}{\verb{[glm, fit_logit, fit_clogit]} A fitted RSF or (i)SSF model.
 Should be fit to \emph{training} dataset separate from the testing data.}
 
-\item{test_dat}{\verb{[data.frame]} \cr A \code{data.frame} with \emph{testing} data from
+\item{test_dat}{\verb{[data.frame]} A \code{data.frame} with \emph{testing} data from
 which to sample test points. Should be separate from the data used to train
 the model passed to \code{object}.}
 

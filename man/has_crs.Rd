@@ -7,7 +7,7 @@
 has_crs(x, ...)
 }
 \arguments{
-\item{x}{\code{[any]} \cr Object to check.}
+\item{x}{\code{[any]} Object to check.}
 
 \item{...}{Further arguments, none implemented.}
 }

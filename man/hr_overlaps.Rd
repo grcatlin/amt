@@ -25,16 +25,16 @@ hr_overlap(x, ...)
 
 \item{...}{Further arguments, none implemented.}
 
-\item{type}{\verb{[character](1)} \cr Type of index, should be one of \code{hr}, \code{phr},
+\item{type}{\verb{[character](1)} Type of index, should be one of \code{hr}, \code{phr},
 \code{vi}, \code{ba}, \code{udoi}, or \code{hd}.}
 
-\item{conditional}{\verb{[logical](1)} \cr Whether or not conditional UDs are
+\item{conditional}{\verb{[logical](1)} Whether or not conditional UDs are
 used. If \code{TRUE} levels from that were used to estimate home ranges will be
 used.}
 
-\item{which}{\verb{[character = "consecutive"]} \cr Should only consecutive overlaps be calculated or all combinations?}
+\item{which}{\verb{[character = "consecutive"]} Should only consecutive overlaps be calculated or all combinations? Possible values all \code{all}, \code{consecutive} and \code{one_to_all}.}
 
-\item{labels}{\verb{[character=NULL]} \cr Labels for different instances. If \code{NULL} (the default) numbers will be used.}
+\item{labels}{\verb{[character=NULL]} Labels for different instances. If \code{NULL} (the default) numbers will be used.}
 }
 \value{
 \code{data.frame} with the isopleth level and area in units of the

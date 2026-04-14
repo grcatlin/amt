@@ -69,7 +69,7 @@ mk_reg <- function(t1, time_dist, time_tol, start) {
 #' Only retain bursts with a minimum number (= `min_n`) of relocations.
 #'
 #' @template track_xy_star
-#' @param min_n `[numeric(1)=3]` \cr Indicating the minimum number of relocations (=fixes per burst).
+#' @param min_n `[numeric(1)=3]` Indicating the minimum number of relocations (=fixes per burst).
 #' @template dots_none
 #' @name filter_min_n_burst
 #' @return A `tibble` of class `track_xy(t)`.

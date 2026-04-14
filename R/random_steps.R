@@ -3,14 +3,14 @@
 #' Function to generate a given number of random steps for each observed step.
 #'
 #' @param x Steps.
-#' @param n_control `[integer(1)=10]{>1}` \cr The number of control steps paired
+#' @param n_control `[integer(1)=10]{>1}` The number of control steps paired
 #'   with each observed step.
-#' @param sl_distr `[amt_distr]` \cr The step-length distribution.
-#' @param ta_distr `[amt_distr]` \cr The turn-angle distribution.
-#' @param angle `[numeric(1) = 0]{-pi < rel_angle < pi}` \cr Angle for the first step.
-#' @param  rand_sl `[numeric]` \cr Numeric vector with random step lengths an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., gamma or exponential).
-#' @param  rand_ta `[numeric]` \cr Numeric vector with relative turning angles an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., von Mises or uniform).
-#' @param include_observed `[logical(1) = TRUE]` \cr Indicates if observed steps are to be included in the result.
+#' @param sl_distr `[amt_distr]` The step-length distribution.
+#' @param ta_distr `[amt_distr]` The turn-angle distribution.
+#' @param angle `[numeric(1) = 0]{-pi < rel_angle < pi}` Angle for the first step.
+#' @param  rand_sl `[numeric]` Numeric vector with random step lengths an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., gamma or exponential).
+#' @param  rand_ta `[numeric]` Numeric vector with relative turning angles an animal can make. This will usually be random numbers drawn from a suitable distribution (e.g., von Mises or uniform).
+#' @param include_observed `[logical(1) = TRUE]` Indicates if observed steps are to be included in the result.
 #' @template dots_none
 #' @return A `tibble` of class random_steps.
 #' @export

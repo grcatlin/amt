@@ -2,10 +2,10 @@
 #'
 #' This function is a wrapper around `survival::clogit`, making it usable in a piped workflow.
 #'
-#' @param data `[data.frame]` \cr The data used to fit a model.
-#' @param formula `[formula]` \cr The model formula.
-#' @param more `[list]` \cr Optional list that is passed on the output.
-#' @param summary_only `[logical(1)=FALSE]` \cr If `TRUE` only a `broom::tidy` summary of the model is returned.
+#' @param data `[data.frame]` The data used to fit a model.
+#' @param formula `[formula]` The model formula.
+#' @param more `[list]` Optional list that is passed on the output.
+#' @param summary_only `[logical(1)=FALSE]` If `TRUE` only a `broom::tidy` summary of the model is returned.
 #' @param ... Additional arguments, passed to `survival::clogit`.
 #' @name fit_clogit
 #' @return A list with the following entries

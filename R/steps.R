@@ -2,15 +2,21 @@
 #'
 #' `step_lengths` can be use to calculate step lengths of a track. `direction_abs` and `direction_rel` calculate the absolute and relative direction of steps. `steps` converts a `track_xy*` from a point representation to a step representation and automatically calculates step lengths and relative turning angles.
 #'
-#' `dierctions_*()` returns `NA` for 0 step lengths.
+#' `directions_*()` returns `NA` for 0 step lengths.
 #'
 #' @template track_xy_star
-#' @param lonlat `[logical(1)=TRUE]` \cr Should geographical or planar coordinates be used? If `TRUE` geographic distances are calculated.
-#' @param full_circle `[logical(1)=FALSE]` \cr If `TRUE` angles are returned between 0 and $2pi$, otherwise angles are between $-pi$ and $pi$.
-#' @param zero_dir `[character(1)='E']` \cr Indicating the zero direction. Must be either `N`, `E`, `S`, or `W`.
-#' @param clockwise `[logical(1)=FALSE]` \cr Should angles be calculated clock or anti-clockwise?
-#' @param append_last `[logical(1)=TRUE]` \cr If `TRUE` an `NA` is appended at the end of all angles.
-#' @param keep_cols `[character(1)=NULL]{'start', 'end', 'both'}` \cr Should columns with attribute information be transferred to steps? If `keep_cols = 'start'` the attributes from the starting point are use, otherwise the columns from the end points are used.
+#' @param lonlat 
+#' `[logical(1)=TRUE]` Should geographical or planar coordinates be used? If `TRUE` geographic distances are calculated.
+#' @param full_circle 
+#' `[logical(1)=FALSE]` If `TRUE` angles are returned between 0 and $2pi$, otherwise angles are between $-pi$ and $pi$.
+#' @param zero_dir 
+#' `[character(1)='E']` Indicating the zero direction. Must be either `N`, `E`, `S`, or `W`.
+#' @param clockwise 
+#' `[logical(1)=FALSE]` Should angles be calculated clock or anti-clockwise?
+#' @param append_last 
+#' `[logical(1)=TRUE]` If `TRUE` an `NA` is appended at the end of all angles.
+#' @param keep_cols 
+#' `[character(1)=NULL]{'start', 'end', 'both'}` Should columns with attribute information be transferred to steps? If `keep_cols = 'start'` the attributes from the starting point are use, otherwise the columns from the end points are used.
 #' @param ... Further arguments, none implemented
 #'
 #' @return `[numeric]` \cr For `step_lengths()` and `direction_*` a numeric vector. \cr
@@ -230,7 +236,7 @@ steps.track_xy <- function(x, lonlat = FALSE,
 }
 
 #' @export
-#' @param diff_time_units `[character(1)='auto']` \cr The unit for time differences, see `?difftime`.
+#' @param diff_time_units `[character(1)='auto']` The unit for time differences, see `?difftime`.
 #' @rdname steps
 steps.track_xyt <- function(x, lonlat = FALSE,
                             keep_cols = NULL,

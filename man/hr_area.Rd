@@ -20,7 +20,7 @@ hr_area(x, ...)
 
 \item{...}{Further arguments, none implemented.}
 
-\item{units}{\verb{[logic(1)]} \cr Should areas be returned as units? If \code{FALSE} areas are returned as numeric values.}
+\item{units}{\verb{[logic(1)]} Should areas be returned as units? If \code{FALSE} areas are returned as numeric values.}
 
 \item{level}{The level at which the area will be calculated.}
 }

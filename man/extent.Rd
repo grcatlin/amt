@@ -17,7 +17,7 @@ extent_both(x, ...)
 extent_max(x, ...)
 }
 \arguments{
-\item{x}{\code{[track_xy, track_xyt, steps]} \cr Either a track created with \code{mk_track} or \code{track}, or \code{steps}.}
+\item{x}{\code{[track_xy, track_xyt, steps]} Either a track created with \code{mk_track} or \code{track}, or \code{steps}.}
 
 \item{...}{Further arguments, none implemented.}
 }
